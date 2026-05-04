@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Collection</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      padding: 2rem 1rem;
+    }
+
+    .wrapper {
+      width: 100%;
+      max-width: 480px;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: #aaa;
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    ul.list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      border: 0.5px solid #e0ddd6;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #e0ddd6;
+    }
+
+    ul.list li {
+      background: #fff;
+      padding: 1.1rem 1.4rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background 0.15s;
+    }
+
+    ul.list li:hover { background: #faf9f7; }
+
+    .item-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .num {
+      font-size: 13px;
+      color: #bbb;
+      min-width: 14px;
+    }
+
+    .name {
+      font-size: 15px;
+      font-weight: 500;
+      color: #1a1a1a;
+    }
+
+    .sub {
+      font-size: 12px;
+      color: #aaa;
+      margin-top: 2px;
+    }
+
+    .tag {
+      font-size: 12px;
+      color: #888;
+      background: #f3f2ef;
+      padding: 4px 10px;
+      border-radius: 20px;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 400px) {
+      .name { font-size: 14px; }
+      ul.list li { padding: 1rem; }
+    }
+    .lt{
+      text-decoration: line-through;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+    <p class="eyebrow">Cars Collection</p>
+
+    <ul class="list">
+
+      <li>
+        <div class="item-left">
+          <span class="num">01</span>
+          <div>
+            <p class="name">Audi</p>
+            <p class="sub">German</p>
+          </div>
+        </div>
+        <span class="tag">Sedan</span>
+      </li>
+
+      <li>
+        <div class="item-left">
+          <span class="num">02</span>
+          <div>
+            <p class="name">BMW</p>
+            <p class="sub">German</p>
+          </div>
+        </div>
+        <span class="tag">Coupe</span>
+      </li>
+
+      <li>
+        <div class="item-left">
+          <span class="num">03</span>
+          <div>
+            <p class="name">Rolls-Royce</p>
+            <p class="sub">British</p>
+          </div>
+        </div>
+        <span class="tag">Luxury</span>
+      </li>
+
+      <li>
+        <div class="item-left">
+          <span class="num">04</span>
+          <div>
+            <p class="name">Lamborghini</p>
+            <p class="sub">Italian</p>
+          </div>
+        </div>
+        <span class="tag">Supercar</span>
+      </li>
+
+      <li>
+        <div class="item-left">
+          <span class="num">05</span>
+          <div>
+            <p class="name">Mercedes</p>
+            <p class="sub">German</p>
+          </div>
+        </div>
+        <span class="tag">Sedan</span>
+      </li>
+
+    </ul>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
